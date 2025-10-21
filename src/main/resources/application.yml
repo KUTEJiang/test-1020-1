@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: photo-upload-system
+
+app:
+  version: 1.0.0
+  name: Photo Upload System
+
+hello:
+  default-name: World
+  supported-languages:
+    - zh
+    - en
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
